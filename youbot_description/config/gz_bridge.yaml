@@ -1,0 +1,67 @@
+- ros_topic_name: "/clock"
+  gz_topic_name: "/clock"
+  ros_type_name: "rosgraph_msgs/msg/Clock"
+  gz_type_name: "gz.msgs.Clock"
+  direction: GZ_TO_ROS
+
+
+- ros_topic_name: "scan_front"
+  gz_topic_name: "/scan_front"
+  ros_type_name: "sensor_msgs/msg/LaserScan"
+  gz_type_name: "gz.msgs.LaserScan"
+  direction: GZ_TO_ROS
+  lazy: false
+
+- ros_topic_name: "scan_rear"
+  gz_topic_name: "/scan_rear"
+  ros_type_name: "sensor_msgs/msg/LaserScan"
+  gz_type_name: "gz.msgs.LaserScan"
+  direction: GZ_TO_ROS
+  lazy: false
+
+- ros_topic_name: "/microsoft_lifecam/image_raw"
+  gz_topic_name: "/microsoft_lifecam/image"
+  ros_type_name: "sensor_msgs/msg/Image"
+  gz_type_name: "gz.msgs.Image"
+  direction: GZ_TO_ROS
+  lazy: false
+# 2. Color Camera Info (Required for aligning the point cloud)
+- ros_topic_name: "/microsoft_lifecam/camera_info"
+  gz_topic_name: "/microsoft_lifecam/camera_info"
+  ros_type_name: "sensor_msgs/msg/CameraInfo"
+  gz_type_name: "gz.msgs.CameraInfo"
+  direction: GZ_TO_ROS
+  lazy: false
+# 3. Depth Image
+# - ros_topic_name: "/microsoft_lifecam/depth_image"
+#   gz_topic_name: "/microsoft_lifecam/depth_image"
+#   ros_type_name: "sensor_msgs/msg/Image"
+#   gz_type_name: "gz.msgs.Image"
+#   direction: GZ_TO_ROS
+#   lazy: false
+
+- ros_topic_name: "/openni/rgbd/image_raw"
+  gz_topic_name: "/openni/rgbd/image"
+  ros_type_name: "sensor_msgs/msg/Image"
+  gz_type_name: "gz.msgs.Image"
+  direction: GZ_TO_ROS
+  lazy: false
+# 2. Color Camera Info (Required for aligning the point cloud)
+- ros_topic_name: "/openni/rgbd/camera_info"
+  gz_topic_name: "/openni/rgbd/camera_info"
+  ros_type_name: "sensor_msgs/msg/CameraInfo"
+  gz_type_name: "gz.msgs.CameraInfo"
+  direction: GZ_TO_ROS
+  lazy: false
+# 3. Depth Image
+- ros_topic_name: "/openni/rgbd/depth_image"
+  gz_topic_name: "/openni/rgbd/depth_image"
+  ros_type_name: "sensor_msgs/msg/Image"
+  gz_type_name: "gz.msgs.Image"
+  direction: GZ_TO_ROS
+  lazy: false
+- ros_topic_name: "/openni/rgbd/points"
+  gz_topic_name: "/openni/rgbd/points"
+  ros_type_name: "sensor_msgs/msg/PointCloud2"
+  gz_type_name: "gz.msgs.PointCloudPacked"
+  direction: GZ_TO_ROS

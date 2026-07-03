@@ -1,0 +1,20 @@
+twist_mux:
+  ros__parameters:
+    use_stamped: false
+    topics:
+      joystick:
+        topic   : joy_vel
+        timeout : 0.1
+        priority: 99
+      keyboard: 
+        topic   : key_vel
+        timeout : 0.2
+        priority: 90
+      navigation: 
+        topic   : cmd_vel
+        timeout : 0.1
+        priority: 80
+      web_vel   :
+        topic   : web_vel
+        timeout : 0.1
+        priority: 70

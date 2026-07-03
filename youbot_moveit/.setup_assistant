@@ -1,0 +1,23 @@
+moveit_setup_assistant_config:
+  urdf:
+    package: youbot_description
+    relative_path: robots/youbot-sensors.urdf.xacro
+  srdf:
+    relative_path: config/youbot.srdf
+  package_settings:
+    author_name: mohamed
+    author_email: mohamed@todo
+    generated_timestamp: 1781093046
+  control_xacro:
+    command:
+      - position
+    state:
+      - position
+  modified_urdf:
+    xacros:
+      - control_xacro
+  control_xacro:
+    command:
+      - position
+    state:
+      - position
