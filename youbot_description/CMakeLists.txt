@@ -8,7 +8,7 @@ endif()
 # find dependencies
 find_package(ament_cmake REQUIRED)
   install(
-    DIRECTORY robots meshes gazebo control urdf launch rviz config
+    DIRECTORY robots meshes gazebo control urdf launch rviz config worlds models
     DESTINATION share/${PROJECT_NAME}
   )
 ament_package()
