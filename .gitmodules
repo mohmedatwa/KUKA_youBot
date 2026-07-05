@@ -1,0 +1,3 @@
+[submodule "2D_Scan_Merger_ROS2"]
+	path = 2D_Scan_Merger_ROS2
+	url = https://github.com/ali-pahlevani/2D_Scan_Merger_ROS2.git
