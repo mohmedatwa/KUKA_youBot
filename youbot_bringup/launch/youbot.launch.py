@@ -43,6 +43,32 @@ def generate_launch_description():
         }.items()
     )
 
+    scan_merger = Node(
+    package='youbot_utils',
+    executable='scan_merger_node',
+    name='scan_merger',
+    output='screen',
+    parameters=[{
+        'target_frame': 'base_link',
+        'front_topic': '/scan_front',
+        'rear_topic': '/scan_rear',
+        'output_topic': '/scan',
+        'angle_increment': 0.0058,   # match your actual lidar resolution
+        'range_min': 0.05,
+        'range_max': 12.0,
+    }],
+)
+    
+    navigation = IncludeLaunchDescription(
+        os.path.join(
+            get_package_share_directory("youbot_navigation"),
+            "launch",
+            "navigation.launch.py"
+        ),
+        launch_arguments={
+            "use_sim_time": use_sim_time
+        }.items()
+    )
     rviz_node = Node(
     package="rviz2",
     executable="rviz2",
@@ -55,5 +81,7 @@ def generate_launch_description():
         declare_use_sim_time_cmd,
         gazebo,
         controller,
+        scan_merger,
+        navigation,
         rviz_node,
     ])
